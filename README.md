@@ -1,6 +1,6 @@
 # Hi there, I'm Ahmed 👋
 
-Welcome to my GitHub profile! I'm a passionate developer with interests in cybersecurity, backend development, and system design.
+Welcome to my GitHub profile! I'm a junior computer science student @ Ain Shams University and passionate developer with interests in cybersecurity, web development, and system design.
 
 ## 🚀 About Me
 - 💻 Currently learning: **Qt, Node.JS, React**
