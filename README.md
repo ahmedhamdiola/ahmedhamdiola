@@ -17,6 +17,7 @@ Welcome to my GitHub profile! I'm a junior computer science student @ Ain Shams 
 - 🔹 [Gym & Padel Management System (C++/Qt)](https://github.com/ahmedhamdiola/XFitGym)
 - 🔹 [Flappy Bird Advanced (C++/SFML)](https://github.com/ahmedhamdiola/FlappyBird---Space-Version)
 - 🔹 [Food Ordering System (Java/JavaFX)](https://github.com/xxGALACTICOS/Resturant_system)
+- 🔹 [Hospital Readmission Predictor (Python)](https://github.com/ahmedhamdiola/Hospital_Readmission_Prediction_Project)
 
 ## 📫 How to reach me
 - Email: `ahmedhamdyua07@gmail.com`
