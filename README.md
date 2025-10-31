@@ -1,16 +1,14 @@
 # Hi there, I'm Ahmed 👋
 
-Welcome to my GitHub profile! I'm a junior computer science student @ Ain Shams University and passionate developer with interests in cybersecurity, web development, and system design.
-
+Welcome to my GitHub profile! I'm a junior computer science student @ Ain Shams University.
 ## 🚀 About Me
-- 💻 Currently learning: **Qt, Node.JS, React**
+- 💻 Currently learning: **Node.JS, React**
 - 🔐 Exploring: **XSS, SQL Injection, Zero-Click Exploits (ethically)**
-- 🎯 Goals: Become a full-stack developer with strong security skills
+- 🎯 Goals: Become a backend developer with strong security skills
 
 ## 🛠️ Technologies
 - **Languages:** C++, Python, SQL, CSS, Java, Javascript
-- **Frameworks:** Qt, Node.JS (learning), React (learning)
-- **Hobbies:** Problem Solving, GUI design, pen testing
+- **Frameworks:** Qt, SFML, JavaFX, Node.JS (learning), React (learning)
 
 ## 📌 Pinned Projects
 <!-- Add links to your top projects -->
@@ -26,4 +24,4 @@ Welcome to my GitHub profile! I'm a junior computer science student @ Ain Shams 
 
 ---
 
-_“Code is like humor. When you have to explain it, it’s bad.” – Cory House_
+وَأَن لَّيْسَ لِلإِنسَانِ إِلاَّ مَا سَعَى * وَأَنَّ سَعْيَهُ سَوْفَ يُرَى * ثُمَّ يُجْزَاهُ الْجَزَاء الأَوْفَى
