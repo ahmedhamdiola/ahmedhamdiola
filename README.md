@@ -4,14 +4,13 @@ Welcome to my GitHub profile! I'm a junior computer science student @ Ain Shams 
 ## 🚀 About Me
 - 💻 Currently learning: **Node.JS, React**
 - 🔐 Exploring: **XSS, SQL Injection, Zero-Click Exploits (ethically)**
-- 🎯 Goals: Become a backend developer with strong security skills
+- 🎯 Goals: Become a fullstack developer with strong security skills
 
 ## 🛠️ Technologies
-- **Languages:** C++, Python, SQL, CSS, Java, Javascript
-- **Frameworks:** Qt, SFML, JavaFX, Node.JS (learning), React (learning)
+- **Languages:** C++, Python, SQL, Java, Javascript, Typescript, C#
+- **Frameworks:** Qt, SFML, JavaFX, Node.JS, React
 
 ## 📌 Pinned Projects
-<!-- Add links to your top projects -->
 - 🔹 [Gym & Padel Management System (C++/Qt)](https://github.com/ahmedhamdiola/XFitGym)
 - 🔹 [Flappy Bird Advanced (C++/SFML)](https://github.com/ahmedhamdiola/FlappyBird---Space-Version)
 - 🔹 [Food Ordering System (Java/JavaFX)](https://github.com/xxGALACTICOS/Resturant_system)
