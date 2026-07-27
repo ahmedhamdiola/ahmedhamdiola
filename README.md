@@ -10,8 +10,6 @@ I'm a senior computer science student @ Ain Shams University.
 - **Languages:** C++, Python, SQL, Java, Javascript, Typescript, C#
 - **Frameworks:** React, Node.js, Express.js, .NET, Tailwind CSS, Qt, SFML, JavaFX, Git
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedhamdiola&layout=compact&theme=tokyonight)
-
 ## 📌 Pinned Projects
 - 🔹 [Gym & Padel Management System (C++/Qt)](https://github.com/ahmedhamdiola/XFitGym)
 - 🔹 [Flappy Bird Advanced (C++/SFML)](https://github.com/ahmedhamdiola/FlappyBird---Space-Version)
