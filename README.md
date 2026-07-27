@@ -1,14 +1,16 @@
 # Hi there, I'm Ahmed 👋
 
-I'm a junior computer science student @ Ain Shams University.
+I'm a senior computer science student @ Ain Shams University.
 ## 🚀 About Me
-- 💻 Currently learning: **Node.JS, React, .NET**
-- 🔐 Exploring: **XSS, SQL Injection, Zero-Click Exploits (ethically)**
-- 🎯 Goals: Become a fullstack developer with strong security skills
+- 💻 Currently learning: **Node.JS, React, .NET, Next.JS**
+- 🌱 Interested in: **Frontend Development, Backend Development, System Design**
+- 🎯 Goals: Become a skilled full-stack software engineer
 
 ## 🛠️ Technologies
 - **Languages:** C++, Python, SQL, Java, Javascript, Typescript, C#
-- **Frameworks:** Qt, SFML, JavaFX, Node.JS, React
+- **Frameworks:** React, Node.js, Express.js, .NET, Tailwind CSS, Qt, SFML, JavaFX, Git
+
+![Ahmed's GitHub stats](https://github-readme-stats.vercel.app/api?username=ahmedhamdiola&show_icons=true&theme=tokyonight)
 
 ## 📌 Pinned Projects
 - 🔹 [Gym & Padel Management System (C++/Qt)](https://github.com/ahmedhamdiola/XFitGym)
