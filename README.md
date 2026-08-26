@@ -1,6 +1,6 @@
 # Hi there, I'm Ahmed 👋
 
-I'm a senior computer science student @ Ain Shams University.
+I'm a senior computer science student @ Ain Shams University, Ex-Intern React.js @ Ejada
 ## 🚀 About Me
 - 💻 Currently learning: **Node.JS, React, .NET, Next.JS**
 - 🌱 Interested in: **Frontend Development, Backend Development, System Design**
