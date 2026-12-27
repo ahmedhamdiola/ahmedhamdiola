@@ -1,6 +1,6 @@
 # Hi there, I'm Ahmed 👋
 
-I'm a Senior Computer Science student at Ain Shams University and a Software Engineer passionate about building applications and solving real-world problems.
+I'm a Senior Computer Science student at Ain Shams University and a Software Engineer passionate about building scalable applications and solving real-world problems.
 
 Former React.js Intern at Ejada.
 
@@ -60,9 +60,9 @@ Former React.js Intern at Ejada.
 
 - 🔹 [Edumate – E-Learning Platform](https://github.com/ahmedhamdiola/e-learning)
 - 🔹 [3yadty – Clinic Mobile App](https://github.com/ahmedhamdiola/restaurant_mobile_app)
+- 🔹 [DODZ – Restaurant Ordering & Management Platform](https://github.com/ahmedhamdiola/dodz-restaurant-system)
 - 🔹 [SOMEWEAR – Streetwear E-Commerce Platform](https://github.com/ahmedhamdiola/somewear)
 - 🔹 [XFit – Gym & Padel Management System](https://github.com/ahmedhamdiola/XFitGym)
-- 🔹 [Flappy Bird – Space Version](https://github.com/ahmedhamdiola/FlappyBird---Space-Version)
 
 ## 📫 Let's Connect
 
