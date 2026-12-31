@@ -58,11 +58,11 @@ Former React.js Intern at Ejada.
 
 ## 📌 Featured Projects
 
-- 🔹 [Edumate – E-Learning Platform](https://github.com/ahmedhamdiola/e-learning)
-- 🔹 [3yadty – Clinic Mobile App](https://github.com/ahmedhamdiola/restaurant_mobile_app)
-- 🔹 [DODZ – Restaurant Ordering & Management Platform](https://github.com/ahmedhamdiola/dodz-restaurant-system)
-- 🔹 [SOMEWEAR – Streetwear E-Commerce Platform](https://github.com/ahmedhamdiola/somewear)
-- 🔹 [XFit – Gym & Padel Management System](https://github.com/ahmedhamdiola/XFitGym)
+- 🔹 [Edumate – E-Learning Platform](https://github.com/ahmedhamdiola/e-learning) — Angular · Spring Boot
+- 🔹 [3yadty – Clinic Mobile App](https://github.com/ahmedhamdiola/restaurant_mobile_app) — Kotlin/Flutter · Supabase
+- 🔹 [DODZ – Restaurant Ordering & Management Platform](https://github.com/ahmedhamdiola/dodz-restaurant-system) — React · Node/Express (PostgreSQL)
+- 🔹 [SOMEWEAR – Streetwear E-Commerce Platform](https://github.com/ahmedhamdiola/somewear) — React · Node/Express (SQLite)
+- 🔹 [XFit – Gym & Padel Management System](https://github.com/ahmedhamdiola/XFitGym) — C++ · Qt
 
 ## 📫 Let's Connect
 
